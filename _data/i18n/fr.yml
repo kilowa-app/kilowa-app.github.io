@@ -1,0 +1,90 @@
+# Textes des éléments de _includes en français ; mêmes clés que de.yml.
+name: Français
+og_locale: fr_CH
+appstore:
+  download: Télécharger dans l’App Store
+  soon: Bientôt dans l’App Store
+
+calc:
+  aria: Calculateur du coût de recharge
+  c: Consommation (kWh aux 100 km)
+  p: Prix de l’électricité (par kWh)
+  g: Abonnements par mois
+  k: Kilomètres parcourus par mois
+  l: Comparaison voiture à essence (litres aux 100 km)
+  b: Prix de l’essence (par litre)
+  locale: fr-CH
+  first_big: "7,40"
+  first_power: "5,40"
+  first_fee: "2,00"
+  first_petrol: "11,70"
+  first_diff: "4,30"
+  first_year: "516,00"
+  meta: Tous les montants dans votre devise, par exemple EUR ou CHF. Le calculateur fonctionne uniquement dans votre navigateur et n’enregistre rien.
+  per: " aux 100 km"
+  power: "Électricité "
+  fee: " + abonnement "
+  petrol: "Voiture à essence "
+  save: "Vous économisez "
+  about: " aux 100 km, environ "
+  year: " par an."
+  more: "La voiture électrique coûte "
+  more_end: " de plus aux 100 km."
+
+tiers:
+  title: Free, Pro et Pro Famille
+  intro: Commencez gratuitement et sans limite de durée. Pro et Pro Famille sont des achats uniques, pas un abonnement.
+  free_tag: Tout pour saisir et comprendre vos coûts
+  forever: pour toujours
+  free:
+    - Recharges illimitées, avec tarif ou ad hoc
+    - Fournisseurs et tarifs à plusieurs prix, par exemple heures pleines et heures creuses
+    - Recharge à l’étranger dans une autre devise avec votre propre taux de change
+    - Un véhicule avec photo, chiffres clés et cockpit
+    - Un abonnement, compté dans le coût aux 100 km
+    - Bilan des 12 derniers mois
+    - 44 badges, à partager en image
+    - Export CSV et synchronisation iCloud
+  pro_tag: Saisir sans ouvrir l’app, bilan sans limite de durée
+  one_time: achat unique
+  plus_free: "Tout ce qu’offre Free, plus :"
+  pro:
+    - Saisir avec Siri, sans ouvrir l’app
+    - Boutons de tarif dans le Centre de contrôle, sur l’écran verrouillé et sur le bouton Action
+    - Widgets avec vos chiffres du mois
+    - "Comparaison : quel tarif serait moins cher avec vos vrais kWh ?"
+    - Bilan sans limite de durée, avec comparaison à l’année précédente et projection
+    - Rapport annuel en PDF
+    - Plusieurs véhicules avec comparaison des véhicules
+    - Abonnements en nombre illimité et 17 badges supplémentaires
+  pro_soon: "Prévu : véhicules partagés, un carnet de recharge pour plusieurs personnes"
+  family: Pro Famille
+  family_pill: À partir de la version 1.1
+  family_tag: Un seul achat pour tout votre groupe familial Apple
+  plus_pro: "Tout ce qu’offre Pro, plus :"
+  family_items:
+    - Pro pour jusqu’à six personnes de votre groupe familial Apple
+    - Chacun saisit dans des véhicules partagés, sans que chaque personne achète Pro
+    - Via le Partage familial d’Apple, sans compte supplémentaire
+    - Vous avez déjà Pro ? Avec la mise à niveau, vous ne payez que la différence
+  cars: Plusieurs voitures, saisies ensemble
+  family_caption: Un achat, jusqu’à six personnes
+  family_foot: Prévu, pas encore disponible dans l’app.
+  note: Les prix dans l’App Store peuvent varier selon le pays. Pro s’applique à votre compte Apple sur tous vos appareils.
+
+duo:
+  title: Conçu pour l’iPhone Duo
+  lead: "Sur l’iPhone Duo déplié, Kilowa utilise le grand écran en deux moitiés, alignées sur le pli : à gauche la photo et les chiffres clés, à droite votre historique. Vous modifiez une recharge à droite, tandis que la liste reste à gauche. Avec plusieurs voitures, le bilan affiche une colonne par véhicule."
+  previous: Vue précédente
+  next: Vue suivante
+  views: Vues
+  start: Accueil
+  dashboard: Bilan
+  history: Historique
+  card_start: À gauche la photo et les chiffres clés de votre voiture, à droite votre historique. Les deux moitiés sont alignées sur le pli.
+  card_dashboard: Les cartes sont disposées sur deux colonnes côte à côte. Avec plusieurs voitures, le bilan affiche une colonne par véhicule.
+  card_history: Vous modifiez une recharge à droite, tandis que la liste reste à gauche.
+  alt_start: "Kilowa sur l’iPhone Duo déplié : à gauche Petit Éclair avec un coût aux 100 km de 10,89, à droite l’historique"
+  alt_dashboard: "Bilan sur l’iPhone Duo en deux colonnes : coût aux 100 km et coûts du mois"
+  alt_history: "Historique sur l’iPhone Duo : à gauche la liste, à droite une recharge en cours de modification"
+  note: Replié, tout fonctionne comme sur n’importe quel iPhone. La position de défilement et la sélection sont conservées.

@@ -1,0 +1,92 @@
+# Testi dei blocchi in _includes (scelta della lingua, pulsante App Store, calcolatore, prezzi, iPhone Duo) in italiano.
+# Le pagine stesse stanno per intero nel proprio file per ogni lingua. Stesse chiavi di de.yml, en.yml, fr.yml.
+name: Italiano
+og_locale: it_CH
+appstore:
+  download: Scarica su App Store
+  soon: Presto su App Store
+
+calc:
+  aria: Calcolatore dei costi di ricarica
+  c: Consumo (kWh per 100 km)
+  p: Prezzo dell’elettricità (per kWh)
+  g: Canoni al mese
+  k: Km percorsi al mese
+  l: Confronto auto a benzina (litri per 100 km)
+  b: Prezzo della benzina (per litro)
+  # Formato dei numeri del risultato (Intl.NumberFormat) e risultato dei valori precompilati prima del primo calcolo.
+  locale: it-IT
+  first_big: "7,40"
+  first_power: "5,40"
+  first_fee: "2,00"
+  first_petrol: "11,70"
+  first_diff: "4,30"
+  first_year: "516,00"
+  meta: Tutti gli importi nella tua valuta, ad esempio EUR o CHF. Il calcolatore funziona solo nel tuo browser e non salva nulla.
+  per: " per 100 km"
+  power: "Elettricità "
+  fee: " + canone "
+  petrol: "Auto a benzina "
+  save: "Risparmi "
+  about: " per 100 km, circa "
+  year: " all’anno."
+  more: "L’auto elettrica costa "
+  more_end: " in più per 100 km."
+
+tiers:
+  title: Free, Pro e Pro Famiglia
+  intro: Inizia gratis e senza limiti di tempo. Pro e Pro Famiglia sono acquisti unici, nessun abbonamento.
+  free_tag: Tutto per registrare e capire i tuoi costi
+  forever: per sempre
+  free:
+    - Ricariche illimitate, con tariffa o ad hoc
+    - Fornitori e tariffe con più prezzi, ad esempio bassa e alta tariffa
+    - Ricarica all’estero con valuta estera e il tuo tasso di cambio
+    - Un veicolo con foto, dati chiave e cockpit
+    - Un canone, incluso nel costo per 100 km
+    - Dashboard degli ultimi 12 mesi
+    - 44 badge, da condividere come immagine
+    - Esportazione CSV e sincronizzazione iCloud
+  pro_tag: Registrare senza aprire l’app, analisi senza limiti di tempo
+  one_time: una tantum
+  plus_free: "Tutto di Free, in più:"
+  pro:
+    - Registrare con Siri, senza aprire l’app
+    - Pulsanti delle tariffe nel Centro di Controllo, sulla schermata di blocco e sul tasto Azione
+    - Widget con i tuoi dati del mese
+    - "Confronto: quale tariffa costerebbe meno con i tuoi kWh reali?"
+    - Dashboard senza limiti di tempo con confronto con l’anno precedente e proiezione
+    - Resoconto annuale in PDF
+    - Più veicoli con confronto tra veicoli
+    - Canoni illimitati e 17 badge in più
+  pro_soon: "In programma: veicoli condivisi, un registro delle ricariche per più persone"
+  family: Pro Famiglia
+  family_pill: Dalla versione 1.1
+  family_tag: Un solo acquisto per tutto il tuo gruppo In famiglia di Apple
+  plus_pro: "Tutto di Pro, in più:"
+  family_items:
+    - Pro per un massimo di sei persone del tuo gruppo In famiglia di Apple
+    - Tutti registrano nei veicoli condivisi, senza che ognuno debba comprare Pro
+    - Tramite In famiglia di Apple, nessun account in più
+    - Hai già Pro? Con l’upgrade paghi solo la differenza
+  cars: Più auto, registrate insieme
+  family_caption: Un acquisto, fino a sei persone
+  family_foot: In programma, non ancora disponibile nell’app.
+  note: I prezzi su App Store possono variare da paese a paese. Pro vale per il tuo Account Apple su tutti i tuoi dispositivi.
+
+duo:
+  title: Fatta per iPhone Duo
+  lead: "Con iPhone Duo aperto, Kilowa usa il grande schermo in due metà, allineate alla piega: a sinistra foto e dati chiave, a destra la tua cronologia. Modifichi una ricarica a destra, mentre a sinistra resta l’elenco. Con più auto la Dashboard mostra una colonna per veicolo."
+  previous: Vista precedente
+  next: Vista successiva
+  views: Viste
+  start: Inizio
+  dashboard: Dashboard
+  history: Cronologia
+  card_start: A sinistra foto e dati chiave della tua auto, a destra la tua cronologia. Entrambe le metà sono allineate alla piega.
+  card_dashboard: Le schede stanno affiancate in due colonne. Con più auto la Dashboard mostra una colonna per veicolo.
+  card_history: Modifichi una ricarica a destra, mentre a sinistra resta l’elenco.
+  alt_start: "Kilowa su iPhone Duo aperto: a sinistra Piccolo Lampo con 10,89 di costo per 100 km, a destra la cronologia"
+  alt_dashboard: "Dashboard su iPhone Duo in due colonne: costo per 100 km e costi del mese"
+  alt_history: "Cronologia su iPhone Duo: a sinistra l’elenco, a destra una ricarica in modifica"
+  note: Chiuso, tutto funziona come su ogni iPhone. La posizione di scorrimento e la selezione restano.

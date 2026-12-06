@@ -1,0 +1,180 @@
+---
+lang: fr
+title: "Kilowa : carnet de recharge pour voiture électrique sur iPhone · Coûts et consommation"
+og_title: "Kilowa : carnet de recharge pour voiture électrique sur iPhone"
+description: "Kilowa montre ce que coûte vraiment votre voiture électrique : aux 100 km, abonnement compris, à partir de vos recharges. Gratuit, sans compte, sans pistage."
+de: /
+en: /en/
+fr: /fr/
+it: /it/
+---
+<!doctype html>
+<html lang="fr">
+<head>
+{% include head.html %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "{{ site.url }}/#app",
+      "name": "Kilowa : carnet de recharge",
+      "alternateName": ["Kilowa", "Kilowa: E-Auto Ladebuch", "Kilowa: EV Charging Log"],
+      "description": "Carnet de recharge pour voitures électriques sur iPhone. Kilowa enregistre les recharges et calcule le coût aux 100 km abonnement compris, le prix par kWh et la consommation. Les données restent sur l’appareil et, si vous le souhaitez, dans votre iCloud privé.",
+      "url": "{{ site.url }}/fr/",
+      "image": "{{ site.url }}/icon.png",
+      "operatingSystem": "iOS 26 ou version ultérieure",
+      "applicationCategory": "UtilitiesApplication",
+      "inLanguage": ["fr", "de", "en", "it"],
+      "isAccessibleForFree": true,
+      "author": {"@type": "Person", "@id": "{{ site.url }}/#author", "name": "Jörg Wesiak"},
+      {% if site.appstore_id and site.appstore_id != "" %}"downloadUrl": "https://apps.apple.com/app/id{{ site.appstore_id }}",
+      "installUrl": "https://apps.apple.com/app/id{{ site.appstore_id }}",
+      {% endif %}"screenshot": ["{{ site.url }}/img/iphone-fr-1-start.webp", "{{ site.url }}/img/iphone-fr-3-dashboard.webp", "{{ site.url }}/img/iphone-fr-2-erfassen.webp", "{{ site.url }}/img/iphone-fr-7-widget.webp", "{{ site.url }}/img/iphone-fr-8-sperrbildschirm.webp", "{{ site.url }}/img/iphone-fr-9-kontrollzentrum.webp", "{{ site.url }}/img/iphone-fr-12-aktionstaste.webp", "{{ site.url }}/img/iphone-fr-15-vergleichen.webp", "{{ site.url }}/img/duo-fr-1-start.webp"],
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+      "featureList": [
+        "Coût aux 100 km abonnement compris",
+        "Prix par kWh et consommation à partir des kWh facturés",
+        "Fournisseurs et tarifs à plusieurs prix, par exemple heures pleines et heures creuses",
+        "Recharge à l’étranger dans une autre devise avec votre propre taux de change",
+        "Saisie avec Siri, Raccourcis, widget, Centre de contrôle, écran verrouillé et bouton Action",
+        "Bilan avec comparaison à une voiture à essence",
+        "Export CSV et synchronisation iCloud",
+        "Affichage en deux moitiés pour l’iPhone Duo déplié",
+        "Sans compte, sans publicité, sans pistage"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Combien coûte Kilowa ?", "acceptedAnswer": {"@type": "Answer", "text": "Kilowa est gratuit et utilisable sans limite. Kilowa Pro est un achat unique facultatif avec des fonctions supplémentaires, comme la saisie avec Siri sans ouvrir l’app, les widgets, la comparaison des tarifs, le rapport annuel en PDF et plusieurs véhicules. Pro Famille est prévu à partir de la version 1.1 : Pro pour jusqu’à six personnes d’un groupe familial Apple."}},
+        {"@type": "Question", "name": "Ai-je besoin d’un compte ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Kilowa fonctionne sans compte et sans inscription. Il n’y a pas de serveur propre."}},
+        {"@type": "Question", "name": "Où sont mes données ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur votre iPhone et, si vous le souhaitez, dans votre iCloud privé. Kilowa n’affiche pas de publicité et ne fait aucun pistage. La seule connexion en dehors d’Apple est la récupération des taux de change auprès de la Banque centrale européenne."}},
+        {"@type": "Question", "name": "Pourquoi la consommation dans Kilowa diffère-t-elle de celle de l’ordinateur de bord ?", "acceptedAnswer": {"@type": "Answer", "text": "Kilowa calcule avec les kWh facturés, c’est-à-dire l’électricité que vous payez. Les pertes de recharge y sont comprises. L’ordinateur de bord n’affiche généralement que ce qui sort de la batterie. C’est pourquoi Kilowa correspond à votre facture et se situe un peu au-dessus de l’ordinateur de bord."}},
+        {"@type": "Question", "name": "Comment Kilowa calcule-t-il le coût aux 100 km ?", "acceptedAnswer": {"@type": "Answer", "text": "Coûts de recharge plus la part des abonnements sur la période, divisés par les kilomètres parcourus, multipliés par 100. Les kilomètres parcourus découlent du kilométrage saisi à chaque recharge."}},
+        {"@type": "Question", "name": "Sur quels appareils Kilowa fonctionne-t-il ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur l’iPhone à partir d’iOS 26, en allemand, anglais, français et italien, en kilomètres ou en miles. Sur l’iPhone Duo déplié, Kilowa utilise le grand écran en deux moitiés. Il n’existe pas de version Android pour le moment."}},
+        {"@type": "Question", "name": "Ai-je besoin d’Apple Intelligence ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Siri, Raccourcis, les widgets, le Centre de contrôle et toutes les autres fonctions fonctionnent sans Apple Intelligence."}},
+        {"@type": "Question", "name": "Puis-je exporter mes données ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Kilowa exporte vos recharges dans un fichier CSV que vous pouvez ouvrir dans Excel, Numbers ou Google Sheets."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="home">
+<header>
+<a class="brand" href="/fr/"><img src="/icon.png" alt="" width="30" height="30"><span>Kilowa</span></a>
+{% include lang-switch.html %}
+</header>
+<main>
+<section class="hero">
+<div class="wrap hero-in">
+<div class="hero-text">
+<img class="hero-icon" src="/icon.png" alt="Icône de l’app Kilowa" width="84" height="84">
+<h1>Kilowa : le carnet de recharge pour voiture électrique sur iPhone</h1>
+<p class="lead">Combien coûte vraiment votre voiture électrique ? Kilowa le calcule à partir de vos propres recharges : aux 100 km, abonnement compris. Gratuit, sans compte, vos données restent chez vous.</p>
+<p class="cta">{% include appstore.html %}<a class="btn btn-ghost" href="#support">Assistance</a></p>
+<p class="meta">Pour iPhone à partir d’iOS 26 et iPhone Duo · Allemand, anglais, français et italien · Kilomètres ou miles</p>
+</div>
+<figure class="hero-phone"><div class="rib rib-hero" aria-hidden="true"><span><i style="left:0%;width:22%"></i><i style="left:34%;width:24%"></i><i style="left:70%;width:40%"></i></span><span><i style="left:0%;width:12%"></i><i style="left:20%;width:27%"></i><i style="left:60%;width:24%"></i><i style="left:92%;width:20%"></i></span><span><i style="left:0%;width:36%"></i><i style="left:45%;width:28%"></i><i style="left:81%;width:30%"></i></span></div><div class="iphone"><img src="/img/iphone-fr-1-start.webp" width="720" height="1565" alt="Écran d’accueil de Kilowa : Petit Éclair avec un coût aux 100 km de 10,89 EUR et les coûts d’octobre" fetchpriority="high"></div></figure>
+</div>
+</section>
+
+<section class="band">
+<div class="section-head">
+<h2>Ce que Kilowa calcule pour vous</h2>
+<p class="lead">Vous saisissez une recharge avec les kWh ou le total et le kilométrage. Kilowa calcule le reste : prix par kWh, consommation, coût aux 100 km et où va votre argent. À domicile sur la wallbox, en route à la borne, avec un tarif ou ad hoc.</p>
+</div>
+<div class="feature">
+<div class="feature-text">
+<p class="eyebrow">Coûts réels</p>
+<h3>Savoir ce que votre <span class="nobr">voiture électrique</span> coûte vraiment aux 100 km</h3>
+<p>Les abonnements pour la wallbox, la carte de recharge ou une formule de recharge sont comptés au prorata. Vous voyez ainsi ce que coûte vraiment un kilomètre, et pas seulement l’électricité.</p>
+</div>
+<figure class="feature-shot"><div class="rib" aria-hidden="true"><span><i style="left:0%;width:62%"></i></span><span><i style="left:0%;width:38%"></i></span></div><div class="iphone"><img src="/img/iphone-fr-3-dashboard.webp" width="720" height="1565" alt="Bilan : 8,57 EUR aux 100 km et la question « Où va mon argent ? » avec les parts pour Abonnement, Domicile et En route" loading="lazy"></div></figure>
+</div>
+<div class="feature flip quick explore" data-explore>
+<input class="ex-pick" type="radio" name="way" id="way-wid" checked><input class="ex-pick" type="radio" name="way" id="way-lock"><input class="ex-pick" type="radio" name="way" id="way-kc"><input class="ex-pick" type="radio" name="way" id="way-akt"><input class="ex-pick" type="radio" name="way" id="way-siri"><input class="ex-pick" type="radio" name="way" id="way-kurz">
+<div class="feature-text">
+<p class="eyebrow">Saisie rapide</p>
+<h3>Saisir des recharges sans chercher l’app</h3>
+<p>Kilowa est là où vous êtes. Choisissez un moyen et voyez à quoi il ressemble. Tous ouvrent la saisie déjà préremplie, et avec Pro, c’est même possible sans ouvrir l’app.</p>
+<div class="ex-list-wrap"><div class="ex-nav" aria-hidden="true"><button type="button" class="ex-up" data-step="-1" tabindex="-1" aria-label="Moyen précédent"></button><button type="button" class="ex-down" data-step="1" tabindex="-1" aria-label="Moyen suivant"></button></div><div class="ex-body"><ul class="ex-list" aria-label="Moyens de saisir"><li><label class="ex-pill p-wid" for="way-wid"><span class="ex-plus" aria-hidden="true"></span>Widget <span class="pro">Pro</span></label></li><li><label class="ex-pill p-lock" for="way-lock"><span class="ex-plus" aria-hidden="true"></span>Écran verrouillé <span class="pro">Pro</span></label></li><li><label class="ex-pill p-kc" for="way-kc"><span class="ex-plus" aria-hidden="true"></span>Centre de contrôle</label></li><li><label class="ex-pill p-akt" for="way-akt"><span class="ex-plus" aria-hidden="true"></span>Bouton Action</label></li><li><label class="ex-pill p-siri" for="way-siri"><span class="ex-plus" aria-hidden="true"></span>Siri</label></li><li><label class="ex-pill p-kurz" for="way-kurz"><span class="ex-plus" aria-hidden="true"></span>Raccourcis</label></li></ul><div class="ex-cards" aria-live="polite"><p class="ex-card c-wid"><strong>Widget.</strong> Vos chiffres du mois sur l’écran d’accueil, avec des boutons de tarif pour saisir directement. <span class="pro">Pro</span></p><p class="ex-card c-lock"><strong>Écran verrouillé.</strong> Vos chiffres du mois, sans déverrouiller l’iPhone : <span class="num">1</span> sous l’heure, à gauche, le widget avec les coûts du mois et le coût aux 100 km, <span class="num">2</span> à droite, un bouton qui saisit directement une recharge. <span class="pro">Pro</span></p><p class="ex-card c-kc"><strong>Centre de contrôle.</strong> « Saisir une recharge » ouvre la saisie. Avec Pro, vous y placez aussi des boutons de tarif.</p><p class="ex-card c-akt"><strong>Bouton Action.</strong> Une pression ouvre la saisie déjà préremplie. Avec Pro, vous choisissez dans les Réglages <span class="num">1</span> « Saisir avec tarif » et votre tarif, qui se trouve alors directement sur le bouton.</p><p class="ex-card c-siri"><strong>Siri.</strong> Dites « Saisir une recharge dans Kilowa », et Siri ouvre la saisie déjà préremplie. Avec Pro, Siri demande les kWh et le kilométrage et saisit la recharge sans que vous ouvriez l’app. Siri suffit pour cela, Apple Intelligence n’est pas nécessaire.</p><p class="ex-card c-kurz"><strong>Raccourcis.</strong> Kilowa apporte ses propres raccourcis, par exemple Saisir une recharge et Coûts de recharge. Un raccourci ouvre la saisie déjà préremplie, avec votre véhicule et votre tarif.</p></div></div></div>
+</div>
+<figure class="feature-shot"><div class="rib" aria-hidden="true"><span><i style="left:-10%;width:44%"></i><i style="left:56%;width:60%"></i></span><span><i style="left:20%;width:70%"></i></span></div><div class="iphone"><div class="ex-screens"><img class="s-widget" src="/img/iphone-fr-7-widget.webp" width="720" height="1565" alt="Écran d’accueil avec deux widgets Kilowa : 81,12 € en décembre et 8,57 € aux 100 km, avec un bouton de tarif pour Élec Ville Wallbox, Heures pleines, et un bouton + pour saisir" loading="lazy"><img class="s-sperrbildschirm" src="/img/iphone-fr-8-sperrbildschirm.webp" width="720" height="1565" alt="Écran verrouillé avec 9:41, en dessous le widget Kilowa avec 81,12 € en décembre et 8,57 € aux 100 km, et un bouton Kilowa à droite" loading="lazy"><img class="s-kontrollzentrum" src="/img/iphone-fr-9-kontrollzentrum.webp" width="720" height="1565" alt="Centre de contrôle avec les boutons Kilowa « Saisir une recharge » et « Élec Ville Wallbox · Heures creuses »" loading="lazy"><img class="s-erfassen" src="/img/iphone-fr-2-erfassen.webp" width="720" height="1565" alt="Nouvelle recharge rapide (DC) ad hoc à la Borne du Port : 34,8 kWh rechargés, batterie de 20 % à 80 %, kilométrage 9579 km" loading="lazy"><img class="s-kurzbefehle" src="/img/iphone-fr-11-kurzbefehle.webp" width="720" height="1565" alt="Raccourcis Kilowa au choix : Véhicules, Saisir une recharge et Coûts de recharge" loading="lazy"><img class="s-aktionstaste" src="/img/iphone-fr-12-aktionstaste.webp" width="720" height="1565" alt="Réglages du bouton Action avec « Saisir avec tarif » de Kilowa et le tarif Élec Ville Wallbox · Heures pleines" loading="lazy"><div class="hot h-lock" aria-hidden="true"><svg viewBox="0 0 1206 2622" preserveAspectRatio="none" focusable="false"><defs><mask id="lockmask"><rect width="1206" height="2622" fill="#fff"/><rect x="70" y="630" width="430" height="250" rx="32" fill="#000"/><rect x="920" y="670" width="180" height="170" rx="32" fill="#000"/></mask></defs><rect width="1206" height="2622" fill="rgba(0,0,0,.6)" mask="url(#lockmask)"/></svg><span class="hs" style="left:5.80%;top:24.03%;width:35.66%;height:9.53%"><b>1</b></span><span class="hs" style="left:76.29%;top:25.55%;width:14.93%;height:6.48%"><b>2</b></span></div><div class="hot h-akt" aria-hidden="true"><svg viewBox="0 0 1206 2622" preserveAspectRatio="none" focusable="false"><defs><mask id="m-akt"><rect width="1206" height="2622" fill="#fff"/><rect x="95" y="1000" width="1015" height="705" rx="32" fill="#000"/></mask></defs><rect width="1206" height="2622" fill="rgba(0,0,0,.6)" mask="url(#m-akt)"/></svg><span class="hs" style="left:7.88%;top:38.14%;width:84.16%;height:26.89%"><b>1</b></span></div></div></div></figure>
+</div>
+<div class="feature">
+<div class="feature-text">
+<p class="eyebrow">Tarifs et fournisseurs</p>
+<h3>Des tarifs de recharge tels que vous les payez vraiment</h3>
+<p>Des fournisseurs à plusieurs prix, par exemple heures pleines et heures creuses sur la wallbox. La recharge à l’étranger dans une autre devise avec votre propre taux de change. Avec Pro, la comparaison montre quel tarif serait moins cher avec vos vrais kWh.</p>
+</div>
+<figure class="feature-shot"><div class="rib" aria-hidden="true"><span><i style="left:30%;width:80%"></i></span><span><i style="left:-20%;width:52%"></i><i style="left:64%;width:50%"></i></span></div><div class="iphone"><img src="/img/iphone-fr-15-vergleichen.webp" width="720" height="1565" alt="Comparaison pour Domicile : « Courant du Val · Flex » convient le mieux, 11,17 EUR de moins par mois que votre tarif, environ 134 EUR par an" loading="lazy"></div></figure>
+</div>
+<div class="feature flip">
+<div class="feature-text">
+<p class="eyebrow">Confidentialité</p>
+<h3>Vos données de recharge restent chez vous</h3>
+<p>Sans compte, sans publicité, sans pistage, sans serveur propre. Tout se trouve sur votre iPhone et, si vous le souhaitez, dans votre iCloud privé.</p>
+</div>
+<figure class="feature-shot"><div class="rib" aria-hidden="true"><span><i style="left:0%;width:30%"></i><i style="left:42%;width:40%"></i></span><span><i style="left:10%;width:58%"></i></span></div><div class="iphone"><img src="/img/iphone-fr-6-daten.webp" width="720" height="1565" alt="Réglages : astuces, export des données en CSV et synchronisation avec iCloud" loading="lazy"></div></figure>
+</div>
+<div class="calc-block" id="rechner">
+<div class="calc-intro">
+<p class="eyebrow">Calculateur du coût de recharge</p>
+<h3>Calculez ce que votre <span class="nobr">voiture électrique</span> coûte aux 100 km</h3>
+<p>Indiquez votre consommation, le prix de l’électricité et vos abonnements. Les champs sont préremplis avec des valeurs d’exemple, pas avec les prix actuels du marché. Dans l’app, Kilowa fait ce calcul automatiquement à chaque recharge.</p>
+<p><a href="/fr/ev-charging-cost-calculator.html">Le détail du calcul</a></p>
+</div>
+<div class="calc-tool">
+{% include rechner.html %}
+</div>
+</div>
+</section>
+
+{% include duo.html %}
+
+<section class="band band-alt">
+<div class="wrap">
+<div class="section-head"><h2>Comment ça marche</h2></div>
+<ol class="how">
+<li><strong>Créer un véhicule et un tarif</strong>Une courte visite guidée vous accompagne pour le premier tarif.</li>
+<li><strong>Saisir une recharge</strong>Indiquez les kWh ou le montant et le kilométrage, c’est tout.</li>
+<li><strong>Analyser</strong>Le bilan affiche le coût aux 100 km, le prix par kWh, la consommation et la comparaison avec une voiture à essence selon vos hypothèses.</li>
+</ol>
+</div>
+</section>
+
+<section class="band">
+{% include tiers.html %}
+</section>
+
+<section class="band band-alt more">
+<div class="wrap narrow">
+<h2>Questions fréquentes</h2>
+<div class="faq">
+<details><summary>Combien coûte Kilowa ?</summary><p>Kilowa est gratuit et utilisable sans limite. Kilowa Pro est un achat unique facultatif avec des fonctions supplémentaires, comme la saisie avec Siri sans ouvrir l’app, les widgets, la comparaison des tarifs, le rapport annuel en PDF et plusieurs véhicules. Pro Famille est prévu à partir de la version 1.1 : Pro pour jusqu’à six personnes d’un groupe familial Apple.</p></details>
+<details><summary>Ai-je besoin d’un compte ?</summary><p>Non. Kilowa fonctionne sans compte et sans inscription. Il n’y a pas de serveur propre.</p></details>
+<details><summary>Où sont mes données ?</summary><p>Sur votre iPhone et, si vous le souhaitez, dans votre iCloud privé. Kilowa n’affiche pas de publicité et ne fait aucun pistage. La seule connexion en dehors d’Apple est la récupération des taux de change auprès de la Banque centrale européenne. Détails dans la <a href="/fr/privacy.html">politique de confidentialité</a>.</p></details>
+<details><summary>Pourquoi la consommation dans Kilowa diffère-t-elle de celle de l’ordinateur de bord ?</summary><p>Kilowa calcule avec les kWh facturés, c’est-à-dire l’électricité que vous payez. Les pertes de recharge y sont comprises. L’ordinateur de bord n’affiche généralement que ce qui sort de la batterie. C’est pourquoi Kilowa correspond à votre facture et se situe un peu au-dessus de l’ordinateur de bord.</p></details>
+<details><summary>Comment Kilowa calcule-t-il le coût aux 100 km ?</summary><p>Coûts de recharge plus la part des abonnements sur la période, divisés par les kilomètres parcourus, multipliés par 100. Les kilomètres parcourus découlent du kilométrage saisi à chaque recharge. Vous trouverez un exemple dans le <a href="/fr/ev-charging-cost-calculator.html">calculateur du coût de recharge</a>.</p></details>
+<details><summary>Sur quels appareils Kilowa fonctionne-t-il ?</summary><p>Sur l’iPhone à partir d’iOS 26, en allemand, anglais, français et italien, en kilomètres ou en miles. Sur l’iPhone Duo déplié, Kilowa utilise le grand écran en deux moitiés. Il n’existe pas de version Android pour le moment.</p></details>
+<details><summary>Ai-je besoin d’Apple Intelligence ?</summary><p>Non. Siri, Raccourcis, les widgets, le Centre de contrôle et toutes les autres fonctions fonctionnent sans Apple Intelligence.</p></details>
+<details><summary>Puis-je exporter mes données ?</summary><p>Oui. Kilowa exporte vos recharges dans un fichier CSV que vous pouvez ouvrir dans Excel, Numbers ou Google Sheets.</p></details>
+</div>
+
+<h2 id="support">Assistance</h2>
+<div class="card">Des questions, des erreurs ou des idées ? Écrivez à <a href="mailto:kilowa.app@gmail.com">kilowa.app@gmail.com</a>. Merci d’indiquer le modèle d’iPhone et la version d’iOS.</div>
+
+<h2>À propos de Kilowa</h2>
+<p>Kilowa est développé à Zurich. Jörg Wesiak a créé l’app parce qu’il suivait les coûts de recharge de sa propre voiture électrique dans un tableau Excel et que cela devrait être plus simple sur l’iPhone.</p>
+
+<h2>Informations légales</h2>
+<nav class="pages"><a href="/fr/legal-notice.html">Mentions légales</a><a href="/fr/terms.html">Conditions d’utilisation</a><a href="/fr/privacy.html">Politique de confidentialité</a></nav>
+</div>
+</section>
+</main>
+<footer><a href="/fr/">Kilowa</a> <a href="/fr/ev-charging-cost-calculator.html">Calculateur du coût de recharge</a> <a href="/fr/#support">Assistance</a> <a href="/fr/legal-notice.html">Mentions légales</a> <a href="/fr/terms.html">Conditions d’utilisation</a> <a href="/fr/privacy.html">Confidentialité</a><span class="built">Créé le <time datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: "%d/%m/%Y à %H:%M" }}</time></span></footer>
+</body>
+</html>

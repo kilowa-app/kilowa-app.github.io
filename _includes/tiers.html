@@ -1,91 +1,54 @@
-{% assign en = false %}{% if page.lang == 'en' %}{% assign en = true %}{% endif %}
+{% assign t = site.data.i18n[page.lang].tiers %}
 <section class="tiers" aria-labelledby="tiers-title">
-<h2 id="tiers-title">{% if en %}Free, Pro and Pro Family{% else %}Free, Pro und Pro Familie{% endif %}</h2>
-<p class="tiers-intro">{% if en %}Start for free with no time limit. Pro and Pro Family are one-time purchases, not subscriptions.{% else %}Starte gratis und ohne Zeitlimit. Pro und Pro Familie sind Einmalkäufe, kein Abo.{% endif %}</p>
+<h2 id="tiers-title">{{ t.title }}</h2>
+<p class="tiers-intro">{{ t.intro }}</p>
 <div class="tier-grid">
 
 <article class="tier">
 <header class="tier-head">
 <h3>Free</h3>
-<p class="tier-tag">{% if en %}Everything you need to log and understand your costs{% else %}Alles, um deine Kosten zu erfassen und zu verstehen{% endif %}</p>
-<p class="tier-price"><span class="amount">EUR 0.00</span><span class="alt">CHF 0.00</span><span class="per">{% if en %}forever{% else %}für immer{% endif %}</span></p>
+<p class="tier-tag">{{ t.free_tag }}</p>
+<p class="tier-price"><span class="amount">EUR 0.00</span><span class="alt">CHF 0.00</span><span class="per">{{ t.forever }}</span></p>
 </header>
 <ul class="checks">
-{% if en %}<li>Log unlimited charges, on a tariff or ad hoc</li>
-<li>Providers and tariffs with several prices, such as peak and off-peak</li>
-<li>Charging abroad in foreign currency with your own rate</li>
-<li>One vehicle with photo, key figures and cockpit</li>
-<li>One base fee, included in your cost per 100 km</li>
-<li>Dashboard for the last 12 months</li>
-<li>44 badges, shareable as an image</li>
-<li>CSV export and iCloud sync</li>{% else %}<li>Unbegrenzt Ladungen erfassen, mit Tarif oder ad hoc</li>
-<li>Anbieter und Tarife mit mehreren Preisen, etwa Hoch- und Niedertarif</li>
-<li>Laden im Ausland mit Fremdwährung und eigenem Kurs</li>
-<li>Ein Fahrzeug mit Foto, Kennzahlen und Cockpit</li>
-<li>Eine Grundgebühr, eingerechnet in die Kosten pro 100 km</li>
-<li>Dashboard der letzten 12 Monate</li>
-<li>44 Abzeichen, teilbar als Bild</li>
-<li>CSV-Export und iCloud-Sync</li>{% endif %}
-</ul>
+{% for item in t.free %}<li>{{ item }}</li>
+{% endfor %}</ul>
 </article>
 
 <article class="tier tier-pro">
 <header class="tier-head">
 <h3>Pro</h3>
-<p class="tier-tag">{% if en %}Log without opening the app, see every year{% else %}Erfassen ohne App öffnen, Auswertung ohne Zeitgrenze{% endif %}</p>
-<p class="tier-price">{% if site.price_pro_eur != "" %}<span class="amount">EUR {{ site.price_pro_eur }}</span><span class="alt">CHF {{ site.price_pro_chf }}</span>{% endif %}<span class="per">{% if en %}one-time{% else %}einmalig{% endif %}</span></p>
+<p class="tier-tag">{{ t.pro_tag }}</p>
+<p class="tier-price">{% if site.price_pro_eur != "" %}<span class="amount">EUR {{ site.price_pro_eur }}</span><span class="alt">CHF {{ site.price_pro_chf }}</span>{% endif %}<span class="per">{{ t.one_time }}</span></p>
 </header>
-<p class="inherits"><span class="plus" aria-hidden="true">+</span>{% if en %}Everything in Free, plus:{% else %}Alles aus Free, plus:{% endif %}</p>
+<p class="inherits"><span class="plus" aria-hidden="true">+</span>{{ t.plus_free }}</p>
 <ul class="checks">
-{% if en %}<li>Log with Siri without opening the app</li>
-<li>Tariff buttons in Control Center, on the Lock Screen and on the Action button</li>
-<li>Widgets with your monthly numbers</li>
-<li>Tariff check: which tariff would be cheaper with your real kWh?</li>
-<li>Dashboard without time limit, with year-over-year comparison and projection</li>
-<li>Annual report as PDF</li>
-<li>Multiple vehicles with vehicle comparison</li>
-<li>Unlimited base fees and 17 extra badges</li>
-<li>Log by text: describe a charge in one sentence (Apple Intelligence on supported iPhones)</li>
-<li class="soon">Coming: shared vehicles, one charging log for several people</li>{% else %}<li>Erfassen mit Siri, ohne die App zu öffnen</li>
-<li>Tarif-Knöpfe im Kontrollzentrum, auf dem Sperrbildschirm und auf der Aktionstaste</li>
-<li>Widgets mit deinen Monatszahlen</li>
-<li>Tarif-Check: Welcher Tarif wäre mit deinen echten kWh günstiger?</li>
-<li>Dashboard ohne Zeitgrenze mit Vorjahresvergleich und Hochrechnung</li>
-<li>Jahresbericht als PDF</li>
-<li>Mehrere Fahrzeuge mit Fahrzeugvergleich</li>
-<li>Beliebig viele Grundgebühren und 17 zusätzliche Abzeichen</li>
-<li>Erfassen per Text: eine Ladung in einem Satz beschreiben (Apple Intelligence auf unterstützten iPhones)</li>
-<li class="soon">Geplant: Geteilte Fahrzeuge, ein Ladebuch für mehrere Personen</li>{% endif %}
+{% for item in t.pro %}<li>{{ item }}</li>
+{% endfor %}<li class="soon">{{ t.pro_soon }}</li>
 </ul>
 </article>
 
 <article class="tier tier-family">
 <header class="tier-head">
-<h3>{% if en %}Pro Family{% else %}Pro Familie{% endif %} <span class="pill">{% if en %}Coming with 1.1{% else %}Ab Version 1.1{% endif %}</span></h3>
-<p class="tier-tag">{% if en %}One purchase for your whole Apple family group{% else %}Ein Kauf für deine ganze Apple-Familiengruppe{% endif %}</p>
-<p class="tier-price">{% if site.price_family_eur != "" %}<span class="amount">EUR {{ site.price_family_eur }}</span><span class="alt">CHF {{ site.price_family_chf }}</span>{% endif %}<span class="per">{% if en %}one-time{% else %}einmalig{% endif %}</span></p>
+<h3>{{ t.family }} <span class="pill">{{ t.family_pill }}</span></h3>
+<p class="tier-tag">{{ t.family_tag }}</p>
+<p class="tier-price">{% if site.price_family_eur != "" %}<span class="amount">EUR {{ site.price_family_eur }}</span><span class="alt">CHF {{ site.price_family_chf }}</span>{% endif %}<span class="per">{{ t.one_time }}</span></p>
 </header>
-<p class="inherits"><span class="plus" aria-hidden="true">+</span>{% if en %}Everything in Pro, plus:{% else %}Alles aus Pro, plus:{% endif %}</p>
+<p class="inherits"><span class="plus" aria-hidden="true">+</span>{{ t.plus_pro }}</p>
 <ul class="checks">
-{% if en %}<li>Pro for up to six people in your Apple family group</li>
-<li>Everyone can log into shared vehicles, without buying Pro one by one</li>
-<li>Through Apple Family Sharing, no extra account</li>
-<li>Already have Pro? Upgrade and pay only the difference</li>{% else %}<li>Pro für bis zu sechs Personen deiner Apple-Familiengruppe</li>
-<li>Alle erfassen in geteilte Fahrzeuge, ohne dass jede Person Pro einzeln kauft</li>
-<li>Über die Familienfreigabe von Apple, kein zusätzliches Konto</li>
-<li>Du hast schon Pro? Mit dem Upgrade zahlst du nur die Differenz</li>{% endif %}
-</ul>
+{% for item in t.family_items %}<li>{{ item }}</li>
+{% endfor %}</ul>
 <figure class="family-visual" aria-hidden="true">
 <div class="car-row">
 <svg class="car car2" viewBox="0 0 64 32" width="64" height="32"><path d="M8 22h48v-6l-6-2-7-7H22l-8 7-6 2z" fill="currentColor"/><circle cx="18" cy="23" r="5" fill="var(--card)"/><circle cx="18" cy="23" r="3" fill="currentColor"/><circle cx="46" cy="23" r="5" fill="var(--card)"/><circle cx="46" cy="23" r="3" fill="currentColor"/></svg><svg class="car" viewBox="0 0 64 32" width="64" height="32"><path d="M8 22h48v-6l-6-2-7-7H22l-8 7-6 2z" fill="currentColor"/><circle cx="18" cy="23" r="5" fill="var(--card)"/><circle cx="18" cy="23" r="3" fill="currentColor"/><circle cx="46" cy="23" r="5" fill="var(--card)"/><circle cx="46" cy="23" r="3" fill="currentColor"/></svg>
-<span>{% if en %}Several cars, logged together{% else %}Mehrere Autos, gemeinsam erfasst{% endif %}</span>
+<span>{{ t.cars }}</span>
 </div>
 <div class="avatars"><span></span><span></span><span></span><span></span><span></span><span></span></div>
-<figcaption>{% if en %}One purchase, up to six people{% else %}Ein Kauf, bis zu sechs Personen{% endif %}</figcaption>
+<figcaption>{{ t.family_caption }}</figcaption>
 </figure>
-<p class="tier-foot">{% if en %}Planned feature, not yet available in the app.{% else %}Geplant, noch nicht in der App verfügbar.{% endif %}</p>
+<p class="tier-foot">{{ t.family_foot }}</p>
 </article>
 
 </div>
-<p class="tiers-note">{% if en %}Prices in the App Store may vary by country. Pro applies to your Apple ID on all your devices.{% else %}Preise im App Store können je nach Land abweichen. Pro gilt für deine Apple-ID auf all deinen Geräten.{% endif %}</p>
+<p class="tiers-note">{{ t.note }}</p>
 </section>

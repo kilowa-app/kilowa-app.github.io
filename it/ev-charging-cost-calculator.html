@@ -1,0 +1,59 @@
+---
+lang: it
+title: "Calcolatore dei costi di ricarica per auto elettriche: costo per 100 km con canone · Kilowa"
+og_title: "Calcolatore dei costi di ricarica per auto elettriche"
+description: "Calcola quanto costa la tua auto elettrica per 100 km: elettricità più canone per wallbox o tessera di ricarica, a confronto con un’auto a benzina. Gratis, senza registrazione."
+de: /ladekosten-rechner.html
+en: /en/ev-charging-cost-calculator.html
+fr: /fr/ev-charging-cost-calculator.html
+it: /it/ev-charging-cost-calculator.html
+---
+<!doctype html>
+<html lang="it">
+<head>
+{% include head.html %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Calcolatore dei costi di ricarica per auto elettriche",
+  "url": "{{ site.url }}/it/ev-charging-cost-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Tutti con un browser web",
+  "isAccessibleForFree": true,
+  "inLanguage": "it",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+  "author": {"@type": "Person", "@id": "{{ site.url }}/#author", "name": "Jörg Wesiak"}
+}
+</script>
+</head>
+<body>
+<header>
+<a class="brand" href="/it/"><img src="/icon.png" alt="" width="36" height="36"><span>Kilowa</span></a>
+{% include lang-switch.html %}
+</header>
+<main>
+<h1>Calcolatore dei costi di ricarica per auto elettriche</h1>
+<p class="lead">Quanto costa la tua auto elettrica per 100 km, se conta anche il canone per wallbox, tessera di ricarica o abbonamento? Inserisci i tuoi valori. I campi sono precompilati con valori di esempio, non con prezzi di mercato attuali.</p>
+
+{% include rechner.html %}
+
+<h2>Come si calcola</h2>
+<p><strong>Elettricità per 100 km</strong> = consumo × prezzo dell’elettricità<br>
+<strong>Canone per 100 km</strong> = canoni al mese ÷ km percorsi al mese × 100<br>
+<strong>Costo per 100 km</strong> = elettricità per 100 km + canone per 100 km</p>
+<p>Esempio con i valori precompilati: 18 kWh × 0,30 = 5,40 per l’elettricità. 20 di canone con 1000 km al mese danno 2,00 per 100 km. In totale 7,40 per 100 km. L’auto a benzina dell’esempio consuma 6,5 litri a 1,80, quindi 11,70 per 100 km.</p>
+<p>Il canone pesa molto se guidi poco: con 500 km al mese nell’esempio sarebbero 4,00 invece di 2,00 per 100 km.</p>
+
+<h2>Qual è il consumo giusto?</h2>
+<p>Il computer di bordo di solito mostra quello che esce dalla batteria. Durante la ricarica si aggiungono perdite di ricarica, che paghi comunque. Il calcolo più preciso lo fai quindi con i kWh fatturati sulla bolletta o alla colonnina: kWh ricaricati ÷ km percorsi × 100.</p>
+
+<h2>In automatico a ogni ricarica</h2>
+<div class="card">
+<p><strong>Kilowa</strong> lo calcola per te con le tue ricariche, tariffe e chilometraggi reali, anche con bassa e alta tariffa e quando ricarichi all’estero. Senza account, i tuoi dati restano sul tuo iPhone.</p>
+<p class="cta">{% include appstore.html %}<a class="btn btn-ghost" href="/it/">Scopri Kilowa</a></p>
+</div>
+</main>
+<footer><a href="/it/">Kilowa</a> <a href="/it/ev-charging-cost-calculator.html">Calcolatore dei costi di ricarica</a> <a href="/it/#support">Supporto</a> <a href="/it/legal-notice.html">Note legali</a> <a href="/it/terms.html">Condizioni d’uso</a> <a href="/it/privacy.html">Privacy</a><span class="built">Creato il <time datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: "%d/%m/%Y alle %H:%M" }}</time></span></footer>
+</body>
+</html>

@@ -14,3 +14,5 @@ plugins:
 exclude:
   - fonts/OFL.txt
   - README.md
+  # Prüf- und Bildskripte (tools/README.md), nicht Teil der Website.
+  - tools

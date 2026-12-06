@@ -1,28 +1,20 @@
-{% assign en = false %}{% if page.lang == 'en' %}{% assign en = true %}{% endif %}<form class="card calc" id="calc" onsubmit="return false" aria-label="{% if en %}EV charging cost calculator{% else %}Ladekosten-Rechner{% endif %}">
+{% assign c = site.data.i18n[page.lang].calc %}<form class="card calc" id="calc" onsubmit="return false" aria-label="{{ c.aria }}">
 <div class="calc-fields">
-{% if en %}<div class="row"><label for="c">Consumption (kWh per 100 km)</label><input id="c" type="number" inputmode="decimal" min="0" step="any" value="18"></div>
-<div class="row"><label for="p">Electricity price (per kWh)</label><input id="p" type="number" inputmode="decimal" min="0" step="any" value="0.30"></div>
-<div class="row"><label for="g">Base fees per month</label><input id="g" type="number" inputmode="decimal" min="0" step="any" value="20"></div>
-<div class="row"><label for="k">Distance per month (km)</label><input id="k" type="number" inputmode="decimal" min="1" step="any" value="1000"></div>
-<div class="row"><label for="l">Petrol car (liters per 100 km)</label><input id="l" type="number" inputmode="decimal" min="0" step="any" value="6.5"></div>
-<div class="row"><label for="b">Petrol price (per liter)</label><input id="b" type="number" inputmode="decimal" min="0" step="any" value="1.80"></div>{% else %}<div class="row"><label for="c">Verbrauch (kWh pro 100 km)</label><input id="c" type="number" inputmode="decimal" min="0" step="any" value="18"></div>
-<div class="row"><label for="p">Strompreis (pro kWh)</label><input id="p" type="number" inputmode="decimal" min="0" step="any" value="0.30"></div>
-<div class="row"><label for="g">Grundgebühren pro Monat</label><input id="g" type="number" inputmode="decimal" min="0" step="any" value="20"></div>
-<div class="row"><label for="k">Gefahrene km pro Monat</label><input id="k" type="number" inputmode="decimal" min="1" step="any" value="1000"></div>
-<div class="row"><label for="l">Vergleich Benziner (Liter pro 100 km)</label><input id="l" type="number" inputmode="decimal" min="0" step="any" value="6.5"></div>
-<div class="row"><label for="b">Benzinpreis (pro Liter)</label><input id="b" type="number" inputmode="decimal" min="0" step="any" value="1.80"></div>{% endif %}
+<div class="row"><label for="c">{{ c.c }}</label><input id="c" type="number" inputmode="decimal" min="0" step="any" value="18"></div>
+<div class="row"><label for="p">{{ c.p }}</label><input id="p" type="number" inputmode="decimal" min="0" step="any" value="0.30"></div>
+<div class="row"><label for="g">{{ c.g }}</label><input id="g" type="number" inputmode="decimal" min="0" step="any" value="20"></div>
+<div class="row"><label for="k">{{ c.k }}</label><input id="k" type="number" inputmode="decimal" min="1" step="any" value="1000"></div>
+<div class="row"><label for="l">{{ c.l }}</label><input id="l" type="number" inputmode="decimal" min="0" step="any" value="6.5"></div>
+<div class="row"><label for="b">{{ c.b }}</label><input id="b" type="number" inputmode="decimal" min="0" step="any" value="1.80"></div>
 </div>
-<output class="result" id="out" for="c p g k l b" aria-live="polite">{% if en %}<span class="big">7.40</span> per 100 km<span class="sub">Electricity 5.40 + base fee 2.00</span><span class="sub">Petrol car 11.70 per 100 km. You save 4.30 per 100 km, about 516.00 a year.</span>{% else %}<span class="big">7.40</span> pro 100 km<span class="sub">Strom 5.40 + Grundgebühr 2.00</span><span class="sub">Benziner 11.70 pro 100 km. Du sparst 4.30 pro 100 km, rund 516.00 pro Jahr.</span>{% endif %}</output>
+<output class="result" id="out" for="c p g k l b" aria-live="polite"><span class="big">{{ c.first_big }}</span>{{ c.per }}<span class="sub">{{ c.power }}{{ c.first_power }}{{ c.fee }}{{ c.first_fee }}</span><span class="sub">{{ c.petrol }}{{ c.first_petrol }}{{ c.per }}. {{ c.save }}{{ c.first_diff }}{{ c.about }}{{ c.first_year }}{{ c.year }}</span></output>
 </form>
-<p class="meta">{% if en %}All amounts in your currency, for example EUR or CHF. The calculator runs only in your browser and stores nothing.{% else %}Alle Beträge in deiner Währung, zum Beispiel CHF oder EUR. Der Rechner läuft nur in deinem Browser und speichert nichts.{% endif %}</p>
+<p class="meta">{{ c.meta }}</p>
 <script>
 (function () {
-  var en = {% if en %}true{% else %}false{% endif %};
-  var t = en
-    ? { per: " per 100 km", power: "Electricity ", fee: " + base fee ", petrol: "Petrol car ", save: "You save ", about: " per 100 km, about ", year: " a year.", more: "The EV costs ", moreEnd: " more per 100 km." }
-    : { per: " pro 100 km", power: "Strom ", fee: " + Grundgebühr ", petrol: "Benziner ", save: "Du sparst ", about: " pro 100 km, rund ", year: " pro Jahr.", more: "Das E-Auto kostet ", moreEnd: " mehr pro 100 km." };
+  var t = { per: {{ c.per | jsonify }}, power: {{ c.power | jsonify }}, fee: {{ c.fee | jsonify }}, petrol: {{ c.petrol | jsonify }}, save: {{ c.save | jsonify }}, about: {{ c.about | jsonify }}, year: {{ c.year | jsonify }}, more: {{ c.more | jsonify }}, moreEnd: {{ c.more_end | jsonify }} };
   var ids = ["c", "p", "g", "k", "l", "b"];
-  var fmt = new Intl.NumberFormat(en ? "en-GB" : "de-CH", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var fmt = new Intl.NumberFormat({{ c.locale | jsonify }}, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   function v(id) { var n = parseFloat(String(document.getElementById(id).value).replace(",", ".")); return isFinite(n) ? n : 0; }
   function calc() {
     var power = v("c") * v("p");

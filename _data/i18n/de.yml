@@ -1,0 +1,93 @@
+# Texte der Bausteine in _includes (Sprachwahl, App-Store-Knopf, Rechner, Preise, iPhone Duo) auf Deutsch.
+# Die Seiten selbst stehen je Sprache ganz in ihrer Datei. Gleiche Schlüssel in en.yml, fr.yml, it.yml.
+name: Deutsch
+og_locale: de_CH
+appstore:
+  download: Im App Store laden
+  soon: Bald im App Store
+
+calc:
+  aria: Ladekosten-Rechner
+  c: Verbrauch (kWh pro 100 km)
+  p: Strompreis (pro kWh)
+  g: Grundgebühren pro Monat
+  k: Gefahrene km pro Monat
+  l: Vergleich Benziner (Liter pro 100 km)
+  b: Benzinpreis (pro Liter)
+  # Zahlenformat des Ergebnisses (Intl.NumberFormat) und das Ergebnis der vorbefüllten Werte vor dem ersten Rechnen.
+  locale: de-CH
+  first_big: "7.40"
+  first_power: "5.40"
+  first_fee: "2.00"
+  first_petrol: "11.70"
+  first_diff: "4.30"
+  first_year: "516.00"
+  meta: Alle Beträge in deiner Währung, zum Beispiel CHF oder EUR. Der Rechner läuft nur in deinem Browser und speichert nichts.
+  per: " pro 100 km"
+  power: "Strom "
+  fee: " + Grundgebühr "
+  petrol: "Benziner "
+  save: "Du sparst "
+  about: " pro 100 km, rund "
+  year: " pro Jahr."
+  more: "Das E-Auto kostet "
+  more_end: " mehr pro 100 km."
+
+tiers:
+  title: Free, Pro und Pro Familie
+  intro: Starte gratis und ohne Zeitlimit. Pro und Pro Familie sind Einmalkäufe, kein Abo.
+  free_tag: Alles, um deine Kosten zu erfassen und zu verstehen
+  forever: für immer
+  free:
+    - Unbegrenzt Ladungen erfassen, mit Tarif oder ad hoc
+    - Anbieter und Tarife mit mehreren Preisen, etwa Hoch- und Niedertarif
+    - Laden im Ausland mit Fremdwährung und eigenem Kurs
+    - Ein Fahrzeug mit Foto, Kennzahlen und Cockpit
+    - Eine Grundgebühr, eingerechnet in die Kosten pro 100 km
+    - Dashboard der letzten 12 Monate
+    - 44 Abzeichen, teilbar als Bild
+    - CSV-Export und iCloud-Sync
+  pro_tag: Erfassen ohne App öffnen, Auswertung ohne Zeitgrenze
+  one_time: einmalig
+  plus_free: "Alles aus Free, plus:"
+  pro:
+    - Erfassen mit Siri, ohne die App zu öffnen
+    - Tarif-Knöpfe im Kontrollzentrum, auf dem Sperrbildschirm und auf der Aktionstaste
+    - Widgets mit deinen Monatszahlen
+    - "Vergleich: Welcher Tarif wäre mit deinen echten kWh günstiger?"
+    - Dashboard ohne Zeitgrenze mit Vorjahresvergleich und Hochrechnung
+    - Jahresbericht als PDF
+    - Mehrere Fahrzeuge mit Fahrzeugvergleich
+    - Beliebig viele Grundgebühren und 17 zusätzliche Abzeichen
+    - "Erfassen per Text: eine Ladung in einem Satz beschreiben (Apple Intelligence auf unterstützten iPhones)"
+  pro_soon: "Geplant: Geteilte Fahrzeuge, ein Ladebuch für mehrere Personen"
+  family: Pro Familie
+  family_pill: Ab Version 1.1
+  family_tag: Ein Kauf für deine ganze Apple-Familiengruppe
+  plus_pro: "Alles aus Pro, plus:"
+  family_items:
+    - Pro für bis zu sechs Personen deiner Apple-Familiengruppe
+    - Alle erfassen in geteilte Fahrzeuge, ohne dass jede Person Pro einzeln kauft
+    - Über die Familienfreigabe von Apple, kein zusätzliches Konto
+    - Du hast schon Pro? Mit dem Upgrade zahlst du nur die Differenz
+  cars: Mehrere Autos, gemeinsam erfasst
+  family_caption: Ein Kauf, bis zu sechs Personen
+  family_foot: Geplant, noch nicht in der App verfügbar.
+  note: Preise im App Store können je nach Land abweichen. Pro gilt für deine Apple-ID auf all deinen Geräten.
+
+duo:
+  title: Gemacht für das iPhone Duo
+  lead: "Aufgeklappt nutzt Kilowa den grossen Bildschirm in zwei Hälften, ausgerichtet am Falz: links Foto und Kennzahlen, rechts dein Verlauf. Eine Ladung bearbeitest du rechts, während links die Liste bleibt. Mit mehreren Autos zeigt das Dashboard eine Spalte pro Fahrzeug."
+  previous: Vorherige Ansicht
+  next: Nächste Ansicht
+  views: Ansichten
+  start: Start
+  dashboard: Dashboard
+  history: Verlauf
+  card_start: Links Foto und Kennzahlen deines Autos, rechts dein Verlauf. Beide Hälften sind am Falz ausgerichtet.
+  card_dashboard: Die Karten stehen in zwei Spalten nebeneinander. Mit mehreren Autos zeigt das Dashboard eine Spalte pro Fahrzeug.
+  card_history: Eine Ladung bearbeitest du rechts, während links die Liste bleibt.
+  alt_start: "Kilowa auf dem aufgeklappten iPhone Duo: links Stadtflitzer mit 10,89 Kosten pro 100 km, rechts der Verlauf"
+  alt_dashboard: "Dashboard auf dem iPhone Duo in zwei Spalten: Kosten pro 100 km und Kosten im Monat"
+  alt_history: "Verlauf auf dem iPhone Duo: links die Liste, rechts eine Ladung in Bearbeitung"
+  note: Zugeklappt funktioniert alles wie auf jedem iPhone. Scrollposition und Auswahl bleiben dabei erhalten.

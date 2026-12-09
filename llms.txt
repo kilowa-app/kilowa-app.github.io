@@ -2,9 +2,9 @@
 ---
 # Kilowa
 
-> Kilowa ist ein Ladebuch für Elektroautos auf dem iPhone (iOS 26 oder neuer), auf Deutsch und Englisch. Es berechnet aus den eigenen Ladungen die Kosten pro 100 km inklusive Grundgebühr, den Preis pro kWh und den Verbrauch. Gratis nutzbar, Pro ist ein optionaler Einmalkauf. Kein Konto, keine Werbung, kein Tracking; Daten bleiben auf dem iPhone und optional im privaten iCloud. Mit zweigeteilten Layouts für das aufgeklappte iPhone Duo. Ab Version 1.1 geplant: Pro Familie (Pro für bis zu sechs Personen einer Apple-Familiengruppe) und geteilte Fahrzeuge. Entwickelt von Jörg Wesiak in Zürich.
+> Kilowa ist ein Ladebuch für Elektroautos auf dem iPhone (iOS 26 oder neuer), auf Deutsch, Englisch, Französisch und Italienisch. Es berechnet aus den eigenen Ladungen die Kosten pro 100 km inklusive Grundgebühr, den Preis pro kWh und den Verbrauch. Gratis nutzbar, Pro ist ein optionaler Einmalkauf. Kein Konto, keine Werbung, kein Tracking; Daten bleiben auf dem iPhone und optional im privaten iCloud. Mit zweigeteilten Layouts für das aufgeklappte iPhone Duo. Ab Version 1.1 geplant: Pro Familie (Pro für bis zu sechs Personen einer Apple-Familiengruppe) und geteilte Fahrzeuge. Entwickelt von Jörg Wesiak in Zürich.
 
-English: Kilowa is an EV charging log for iPhone. It calculates cost per 100 km including base fees, price per kWh and consumption from your own charges. Free, with an optional one-time Pro purchase. No account, no ads, no tracking. Two-pane layouts for the unfolded iPhone Duo; Pro Family and shared vehicles are planned for version 1.1.
+English: Kilowa is an EV charging log for iPhone, in German, English, French and Italian. It calculates cost per 100 km including base fees, price per kWh and consumption from your own charges. Free, with an optional one-time Pro purchase. No account, no ads, no tracking. Two-pane layouts for the unfolded iPhone Duo; Pro Family and shared vehicles are planned for version 1.1.
 
 {% if site.appstore_id and site.appstore_id != "" %}## App Store
 
@@ -16,9 +16,13 @@ English: Kilowa is an EV charging log for iPhone. It calculates cost per 100 km 
 - [Kilowa (English)]({{ site.url }}/en/): features with app screenshots, charging cost calculator, iPhone Duo, Free, Pro and Pro Family, FAQ, support
 - [E-Auto Ladekosten-Rechner]({{ site.url }}/ladekosten-rechner.html): Kosten pro 100 km inklusive Grundgebühr, Vergleich mit Benziner, mit Formel
 - [EV charging cost calculator]({{ site.url }}/en/ev-charging-cost-calculator.html): cost per 100 km including base fees, petrol comparison, with formula
+- [Kilowa (Français)]({{ site.url }}/fr/): fonctions avec captures de l’app, calculateur du coût de recharge, iPhone Duo, Free, Pro et Pro Famille, questions fréquentes, assistance
+- [Calculateur du coût de recharge]({{ site.url }}/fr/ev-charging-cost-calculator.html): coût aux 100 km abonnement compris, comparaison avec une voiture à essence, avec formule
+- [Kilowa (Italiano)]({{ site.url }}/it/): funzioni con schermate dell’app, calcolatore dei costi di ricarica, iPhone Duo, Free, Pro e Pro Famiglia, domande frequenti, assistenza
+- [Calcolatore dei costi di ricarica]({{ site.url }}/it/ev-charging-cost-calculator.html): costo per 100 km canone incluso, confronto con un’auto a benzina, con formula
 
 ## Rechtliches
 
-- [Datenschutzerklärung]({{ site.url }}/datenschutz.html)
-- [Privacy Policy]({{ site.url }}/en/privacy.html)
-- [Impressum]({{ site.url }}/impressum.html)
+- [Impressum]({{ site.url }}/impressum.html), [Legal Notice]({{ site.url }}/en/legal-notice.html), [Mentions légales]({{ site.url }}/fr/legal-notice.html), [Note legali]({{ site.url }}/it/legal-notice.html)
+- [Nutzungsbedingungen]({{ site.url }}/nutzungsbedingungen.html), [Terms of Use]({{ site.url }}/en/terms.html), [Conditions d’utilisation]({{ site.url }}/fr/terms.html), [Condizioni d’uso]({{ site.url }}/it/terms.html)
+- [Datenschutzerklärung]({{ site.url }}/datenschutz.html), [Privacy Policy]({{ site.url }}/en/privacy.html), [Politique de confidentialité]({{ site.url }}/fr/privacy.html), [Informativa sulla privacy]({{ site.url }}/it/privacy.html)

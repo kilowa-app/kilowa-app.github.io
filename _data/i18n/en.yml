@@ -1,0 +1,91 @@
+# Texts of the building blocks in _includes in English; same keys as de.yml.
+name: English
+og_locale: en_US
+appstore:
+  download: Download on the App Store
+  soon: Coming soon to the App Store
+
+calc:
+  aria: EV charging cost calculator
+  c: Consumption (kWh per 100 km)
+  p: Electricity price (per kWh)
+  g: Base fees per month
+  k: Distance per month (km)
+  l: Petrol car (liters per 100 km)
+  b: Petrol price (per liter)
+  locale: en-GB
+  first_big: "7.40"
+  first_power: "5.40"
+  first_fee: "2.00"
+  first_petrol: "11.70"
+  first_diff: "4.30"
+  first_year: "516.00"
+  meta: All amounts in your currency, for example EUR or CHF. The calculator runs only in your browser and stores nothing.
+  per: " per 100 km"
+  power: "Electricity "
+  fee: " + base fee "
+  petrol: "Petrol car "
+  save: "You save "
+  about: " per 100 km, about "
+  year: " a year."
+  more: "The EV costs "
+  more_end: " more per 100 km."
+
+tiers:
+  title: Free, Pro and Pro Family
+  intro: Start for free with no time limit. Pro and Pro Family are one-time purchases, not subscriptions.
+  free_tag: Everything you need to log and understand your costs
+  forever: forever
+  free:
+    - Log unlimited charges, on a tariff or ad hoc
+    - Providers and tariffs with several prices, such as peak and off-peak
+    - Charging abroad in foreign currency with your own rate
+    - One vehicle with photo, key figures and cockpit
+    - One base fee, included in your cost per 100 km
+    - Dashboard for the last 12 months
+    - 44 badges, shareable as an image
+    - CSV export and iCloud sync
+  pro_tag: Log without opening the app, see every year
+  one_time: one-time
+  plus_free: "Everything in Free, plus:"
+  pro:
+    - Log with Siri without opening the app
+    - Tariff buttons in Control Center, on the Lock Screen and on the Action button
+    - Widgets with your monthly numbers
+    - "Comparison: which tariff would be cheaper with your real kWh?"
+    - Dashboard without time limit, with year-over-year comparison and projection
+    - Annual report as PDF
+    - Multiple vehicles with vehicle comparison
+    - Unlimited base fees and 17 extra badges
+    - "Log by text: describe a charge in one sentence (Apple Intelligence on supported iPhones)"
+  pro_soon: "Coming: shared vehicles, one charging log for several people"
+  family: Pro Family
+  family_pill: Coming with 1.1
+  family_tag: One purchase for your whole Apple family group
+  plus_pro: "Everything in Pro, plus:"
+  family_items:
+    - Pro for up to six people in your Apple family group
+    - Everyone can log into shared vehicles, without buying Pro one by one
+    - Through Apple Family Sharing, no extra account
+    - Already have Pro? Upgrade and pay only the difference
+  cars: Several cars, logged together
+  family_caption: One purchase, up to six people
+  family_foot: Planned feature, not yet available in the app.
+  note: Prices in the App Store may vary by country. Pro applies to your Apple ID on all your devices.
+
+duo:
+  title: Made for iPhone Duo
+  lead: "Unfolded, Kilowa uses the large screen in two halves aligned to the fold: photo and key figures on the left, your history on the right. Edit a charge on the right while the list stays on the left. With several cars, the dashboard shows one column per vehicle."
+  previous: Previous view
+  next: Next view
+  views: Views
+  start: Start
+  dashboard: Dashboard
+  history: History
+  card_start: Your car’s photo and key figures on the left, your history on the right. Both halves line up with the fold.
+  card_dashboard: Cards sit side by side in two columns. With several cars, the dashboard shows one column per vehicle.
+  card_history: Edit a charge on the right while the list stays on the left.
+  alt_start: "Kilowa on the unfolded iPhone Duo: City Zipper with 10.89 cost per 100 km on the left, history on the right"
+  alt_dashboard: "Dashboard on iPhone Duo in two columns: cost per 100 km and monthly costs"
+  alt_history: "History on iPhone Duo: list on the left, editing a charge on the right"
+  note: Fold it up and everything works like on any iPhone. Your scroll position and selection stay put.
